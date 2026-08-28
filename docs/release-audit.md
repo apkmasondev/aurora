@@ -44,8 +44,8 @@ Data: 2026-08-28.
 ## Metadata i publikacja
 
 - [x] Title, description, favicon, theme color, robots, Open Graph i Twitter Card.
-- [x] Canonical i OG wskazują `https://apkmasondev.github.io/aurora/`, zgodnie z lokalnym profilem GitHub CLI i nazwą projektu.
+- [x] Canonical i OG wskazują publiczny adres `https://apkmason.dev/aurora/`, na który GitHub Pages kieruje projekt.
 - [x] Workflow wykonuje pełny pipeline jakości przed deploymentem.
-- [ ] Produkcyjny deployment nie został wykonany lokalnie: katalog nie miał repozytorium/remote, a zastany token profilu GitHub CLI był nieważny. Po utworzeniu lub podłączeniu repo `apkmasondev/aurora` push na `main` uruchomi gotowy workflow.
+- [x] Produkcyjne wdrożenie GitHub Pages zakończyło się powodzeniem; publiczny adres odpowiada po HTTPS.
 
-Jeśli docelowy właściciel lub nazwa repozytorium są inne, przed pierwszym wydaniem trzeba zmienić trzy bezwzględne adresy w `index.html` (canonical, `og:url`, `og:image`). `verify-dist` blokuje adresy przykładowe, ale celowo nie zgaduje innego właściciela.
+Jeśli zmieni się domena albo ścieżka publikacji, trzeba zaktualizować trzy bezwzględne adresy w `index.html` (canonical, `og:url`, `og:image`). `verify-dist` blokuje adresy przykładowe, ale celowo nie zgaduje innego celu wdrożenia.
