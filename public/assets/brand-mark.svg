@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Znak Dwa Nieba</title>
+  <desc id="desc">Jedna ciągła linia tworzy dwa lustrzane owale zorzowe po obu stronach równika.</desc>
+  <path d="M64 13C39 13 21 28 21 46c0 17 18 28 43 18 25-10 43 1 43 18 0 18-18 33-43 33S21 100 21 82c0-17 18-28 43-18 25 10 43-1 43-18 0-18-18-33-43-33Z" fill="none" stroke="#ECFFF9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 13C39 13 21 28 21 46c0 17 18 28 43 18" fill="none" stroke="#61F2B1" stroke-width="6" stroke-linecap="round"/>
+  <path d="M64 115c25 0 43-15 43-33 0-17-18-28-43-18" fill="none" stroke="#FF5D82" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="3.5" fill="#FFD36A"/>
+</svg>

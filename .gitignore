@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.workbench/
+.DS_Store
+*.log
+
+# Lokalne sekrety i konfiguracje środowiska.
+.env
+.env.*
+!.env.example
+*.local
+.vscode/
+.idea/
+.codex/
+.agents/
+
+# Wewnętrzny plan wykonawczy nie należy do repozytorium produktu.
+/AURORA_DWA_NIEBA_AGENT_PLAN.md
+
+# Dostarczone mastery źródłowe pozostają lokalne; produkcyjne encode'y są w public/media.
+/Aurora_*.mp4

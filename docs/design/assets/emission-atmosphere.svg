@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Przekrój emisji zorzy według wysokości</title>
+  <desc id="desc">Cztery warstwy świetlne pokazują czerwone i zielone emisje tlenu oraz niebieskie i różowe emisje azotu.</desc>
+  <defs>
+    <linearGradient id="curtain-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF496F" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#FF496F" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF8AA3" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="curtain-green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60F2B1" stop-opacity="0.08"/>
+      <stop offset="0.48" stop-color="#60F2B1" stop-opacity="1"/>
+      <stop offset="1" stop-color="#97FFE0" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="curtain-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5D8CFF" stop-opacity="0.05"/>
+      <stop offset="0.55" stop-color="#789DFF" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#A788FF" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="curtain-pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A86EFF" stop-opacity="0.08"/>
+      <stop offset="0.55" stop-color="#FF64B2" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FF8DD1" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="active" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="none" stroke="#B8D8D0" stroke-opacity="0.18">
+    <path d="M112 95H1080"/><path d="M112 285H1080"/><path d="M112 510H1080"/><path d="M112 735H1080"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M252 78C390 122 442 86 590 115s213 9 342-32c-97 92-84 129-208 156-139 31-302-6-438 46Z" stroke="url(#curtain-red)" stroke-width="78" filter="url(#soft)" opacity="0.42"/>
+    <path d="M255 286c129 32 217-11 332 12 117 24 207 25 342-18-84 76-112 169-227 182-152 17-290-56-428 30Z" stroke="url(#curtain-green)" stroke-width="112" filter="url(#active)"/>
+    <path d="M283 520c105-40 211-17 309 11 116 34 213 19 315-36-75 86-124 133-229 148-126 18-267-18-368 68Z" stroke="url(#curtain-blue)" stroke-width="76" opacity="0.62"/>
+    <path d="M321 676c94-26 166 3 252 35 104 39 193 24 298-23-74 63-112 112-204 127-122 21-223-28-328 28Z" stroke="url(#curtain-pink)" stroke-width="58" opacity="0.74"/>
+  </g>
+  <path d="M112 96V805" fill="none" stroke="#ECFFF9" stroke-opacity="0.48" stroke-width="2"/>
+  <g fill="#ECFFF9">
+    <circle cx="112" cy="95" r="5"/><circle cx="112" cy="285" r="5"/><circle cx="112" cy="510" r="5"/><circle cx="112" cy="735" r="5"/>
+  </g>
+  <path d="M109 808h856c58 0 91-16 124-47" fill="none" stroke="#ECFFF9" stroke-opacity="0.28" stroke-width="3"/>
+</svg>

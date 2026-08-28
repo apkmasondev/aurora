@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' ws:" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#050d14" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="description" content="Dwa polarne nieba, jedna fizyka. Poznaj kolory zorzy i drogę energii od Słońca do obu biegunów Ziemi." />
+    <link rel="canonical" href="https://apkmasondev.github.io/aurora/" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dwa Nieba — jedna gwiazda" />
+    <meta property="og:description" content="Jedna gwiazda potrafi zapalić dwa końce świata." />
+    <meta property="og:url" content="https://apkmasondev.github.io/aurora/" />
+    <meta property="og:image" content="https://apkmasondev.github.io/aurora/og-dwa-nieba.png" />
+    <meta property="og:image:width" content="1536" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:image:alt" content="Zielona i różowa zorza połączone złotym światłem — Dwa Nieba" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Dwa Nieba — zorza północy i południa</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+
+    <header class="site-header" aria-label="Nagłówek strony">
+      <a class="brand" href="#borealis" aria-label="Dwa Nieba — początek">
+        <img src="./assets/brand-mark.svg" width="38" height="38" alt="" />
+        <span>DWA NIEBA</span>
+      </a>
+      <p class="chapter-label" aria-live="polite"><span>01</span> Światło północy</p>
+    </header>
+
+    <nav class="chapter-nav" aria-label="Rozdziały">
+      <a href="#borealis" aria-label="Rozdział 1: Aurora Borealis" aria-current="true"><span>01</span></a>
+      <a href="#kolor" aria-label="Rozdział 2: Kolor zorzy"><span>02</span></a>
+      <a href="#australis" aria-label="Rozdział 3: Aurora Australis"><span>03</span></a>
+      <a href="#bieguny" aria-label="Rozdział 4: Dwa bieguny"><span>04</span></a>
+    </nav>
+
+    <main id="main">
+      <section id="borealis" class="chapter video-chapter video-chapter--north" data-chapter="01" data-label="Światło północy" aria-labelledby="borealis-title">
+        <video class="aurora-video" data-video="borealis" data-src="./media/aurora-borealis.mp4" poster="./media/aurora-borealis-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="video-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span>01</span> PÓŁNOC</p>
+          <h1 id="borealis-title">Światło<br />północy.</h1>
+          <p class="hero-note">Niebo zapala się tam, gdzie cząstki ze Słońca spotykają górną atmosferę.</p>
+        </div>
+        <a class="scroll-cue" href="#kolor"><span>Odkryj kolor</span><i aria-hidden="true"></i></a>
+      </section>
+
+      <section id="kolor" class="chapter color-chapter" data-chapter="02" data-label="Kolor zorzy" aria-labelledby="color-title">
+        <div class="section-copy color-copy">
+          <p class="eyebrow"><span>02</span> EMISJA</p>
+          <h2 id="color-title">Kolor ma<br />wysokość.</h2>
+          <p>Wybierz warstwę. Gaz, wysokość i energia spotkania decydują, jakie światło zobaczymy.</p>
+        </div>
+
+        <div class="emission-stage" style="--active-color: #60f2b1; --active-y: 46%;" data-emission="green">
+          <div class="altitude-scale" aria-hidden="true">
+            <span>300 km</span><span>200 km</span><span>100 km</span><span>80 km</span>
+          </div>
+          <svg class="emission-visual" viewBox="0 0 760 900" role="img" aria-labelledby="emission-title emission-desc">
+            <title id="emission-title">Warstwy kolorów zorzy</title>
+            <desc id="emission-desc">Interaktywna wizualizacja emisji tlenu i azotu na różnych wysokościach.</desc>
+            <defs>
+              <linearGradient id="curtainFade" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="currentColor" stop-opacity="0" />
+                <stop offset=".45" stop-color="currentColor" stop-opacity=".95" />
+                <stop offset="1" stop-color="currentColor" stop-opacity=".04" />
+              </linearGradient>
+              <filter id="auroraSoft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="17" /></filter>
+              <filter id="auroraGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <g class="atmosphere-lines">
+              <path d="M80 114H700"/><path d="M80 335H700"/><path d="M80 560H700"/><path d="M80 772H700"/>
+            </g>
+            <g class="curtains" fill="none" stroke="url(#curtainFade)" stroke-linecap="round">
+              <path class="curtain curtain--red" data-layer="red" d="M178 96c112 44 163-5 278 25 90 23 145 5 214-31-61 76-64 125-162 147-119 27-213-23-329 43" stroke-width="68"/>
+              <path class="curtain curtain--green is-active" data-layer="green" d="M166 298c117 30 168-6 274 18 101 23 158 18 229-22-70 67-77 157-179 173-122 20-211-43-323 29" stroke-width="104"/>
+              <path class="curtain curtain--blue" data-layer="blue" d="M186 530c100-30 169-7 251 22 94 33 155 15 227-33-55 75-83 126-173 143-109 21-195-18-291 57" stroke-width="72"/>
+              <path class="curtain curtain--pink" data-layer="pink" d="M215 714c84-20 143 4 216 35 85 37 146 23 227-18-56 54-79 104-161 119-99 18-171-24-264 31" stroke-width="55"/>
+            </g>
+            <path class="ground-line" d="M80 820h582c39 0 61-12 83-40"/>
+          </svg>
+
+          <div class="emission-points" role="radiogroup" aria-label="Wybierz warstwę emisji">
+            <button type="button" role="radio" aria-checked="false" data-color="red" style="--point-y: 12%; --point-color: #ff5d82"><span>Czerwień</span><small>Tlen · powyżej 200 km</small></button>
+            <button type="button" role="radio" aria-checked="true" data-color="green" style="--point-y: 37%; --point-color: #60f2b1"><span>Zieleń</span><small>Tlen · 100–200 km</small></button>
+            <button type="button" role="radio" aria-checked="false" data-color="blue" style="--point-y: 62%; --point-color: #789dff"><span>Błękit</span><small>Azot · 100–200 km</small></button>
+            <button type="button" role="radio" aria-checked="false" data-color="pink" style="--point-y: 84%; --point-color: #ff73bc"><span>Róż i fiolet</span><small>Azot · poniżej 100 km</small></button>
+          </div>
+        </div>
+
+        <div class="emission-fact" aria-live="polite">
+          <p class="fact-index">O <span>100–200 KM</span></p>
+          <p class="fact-copy">Najczęstsza zieleń pochodzi od tlenu atomowego. Jest dobrze widoczna tam, gdzie atmosfera nie jest jeszcze zbyt rzadka.</p>
+        </div>
+      </section>
+
+      <section id="australis" class="chapter video-chapter video-chapter--south" data-chapter="03" data-label="Światło południa" aria-labelledby="australis-title">
+        <video class="aurora-video" data-video="australis" data-src="./media/aurora-australis.mp4" poster="./media/aurora-australis-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="video-shade" aria-hidden="true"></div>
+        <div class="hero-copy hero-copy--right">
+          <p class="eyebrow"><span>03</span> POŁUDNIE</p>
+          <h2 id="australis-title">Światło<br />południa.</h2>
+          <p class="hero-note">Inny horyzont. Ten sam taniec energii, pola magnetycznego i atmosfery.</p>
+        </div>
+        <a class="scroll-cue scroll-cue--right" href="#bieguny"><span>Połącz dwa nieba</span><i aria-hidden="true"></i></a>
+      </section>
+
+      <section id="bieguny" class="chapter poles-chapter" data-chapter="04" data-label="Dwa bieguny" aria-labelledby="poles-title">
+        <div class="section-copy poles-copy">
+          <p class="eyebrow"><span>04</span> JEDEN SYSTEM</p>
+          <h2 id="poles-title">Dwa nieba.<br />Jedna gwiazda.</h2>
+          <p>Wiatr słoneczny niesie energię. Magnetosfera prowadzi jej część ku dwóm polarnym regionom Ziemi.</p>
+        </div>
+
+        <div class="system-stage" data-focus="both" style="--energy: .55">
+          <svg class="system-visual" viewBox="0 0 1400 900" role="img" aria-labelledby="system-title system-desc">
+            <title id="system-title">Droga energii od Słońca do dwóch biegunów</title>
+            <desc id="system-desc">Słońce po lewej, wiatr słoneczny, magnetosfera i Ziemia z północnym oraz południowym owalem zorzowym.</desc>
+            <defs>
+              <radialGradient id="sunFill" cx="80%" cy="50%" r="70%"><stop offset="0" stop-color="#fff4b8"/><stop offset=".45" stop-color="#ffd36a"/><stop offset="1" stop-color="#f28a35"/></radialGradient>
+              <radialGradient id="earthFill" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#e9fff8"/><stop offset=".42" stop-color="#87bfc7"/><stop offset=".68" stop-color="#244d61"/><stop offset="1" stop-color="#06111a"/></radialGradient>
+              <linearGradient id="solarFlow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd36a"/><stop offset=".74" stop-color="#ffd36a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd36a" stop-opacity="0"/></linearGradient>
+              <filter id="systemGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+            </defs>
+            <g class="sun-group"><circle cx="-84" cy="450" r="250" fill="url(#sunFill)"/><circle class="sun-halo" cx="-84" cy="450" r="276"/></g>
+            <g class="solar-stream" fill="none" stroke="url(#solarFlow)" stroke-linecap="round">
+              <path d="M162 310C390 268 564 296 754 338"/><path d="M154 377C388 350 574 361 790 397"/><path d="M150 450H802"/><path d="M154 523C388 550 574 539 790 503"/><path d="M162 590C390 632 564 604 754 562"/>
+            </g>
+            <g class="field-lines field-lines--north" fill="none" stroke-linecap="round">
+              <path d="M690 450C708 252 844 159 1044 174c173 13 268 116 310 276"/><path d="M724 450c19-153 127-226 294-211 144 13 225 93 273 211"/><path d="M762 450c24-104 111-152 238-135 102 14 166 65 213 135"/>
+            </g>
+            <g class="field-lines field-lines--south" fill="none" stroke-linecap="round">
+              <path d="M690 450c18 198 154 291 354 276 173-13 268-116 310-276"/><path d="M724 450c19 153 127 226 294 211 144-13 225-93 273-211"/><path d="M762 450c24 104 111 152 238 135 102-14 166-65 213-135"/>
+            </g>
+            <ellipse class="magnetosphere" cx="997" cy="450" rx="210" ry="284"/>
+            <g class="earth-group">
+              <circle cx="997" cy="450" r="126" fill="url(#earthFill)"/>
+              <path d="M997 324c-36 29-54 73-54 126s18 97 54 126" fill="#0a202d" fill-opacity=".36"/>
+              <ellipse class="auroral-oval auroral-oval--north" cx="997" cy="354" rx="74" ry="21" transform="rotate(-8 997 354)"/>
+              <ellipse class="auroral-oval auroral-oval--south" cx="997" cy="546" rx="74" ry="21" transform="rotate(-8 997 546)"/>
+              <path class="axis-line" d="M971 330c34 42 46 84 26 120-20 36-8 78 26 120"/>
+              <path class="axis-line" d="M1023 330c-34 42-46 84-26 120 20 36 8 78-26 120"/>
+            </g>
+            <g class="system-labels" aria-hidden="true"><text x="192" y="266">WIATR SŁONECZNY</text><text x="1110" y="145">MAGNETOSFERA</text><text x="1085" y="348">PÓŁNOC</text><text x="1085" y="568">POŁUDNIE</text></g>
+          </svg>
+
+          <div class="focus-control" role="group" aria-label="Wyróżnij region zorzy">
+            <button type="button" data-focus="north">Północ</button>
+            <button type="button" data-focus="both" aria-pressed="true">Oba nieba</button>
+            <button type="button" data-focus="south">Południe</button>
+          </div>
+          <label class="energy-control">
+            <span>Energia strumienia</span>
+            <input type="range" min="1" max="3" step="1" value="2" aria-describedby="energy-fact" />
+            <span class="energy-scale" aria-hidden="true"><i>spokojna</i><i>silna</i></span>
+          </label>
+        </div>
+
+        <div class="system-fact" id="energy-fact" aria-live="polite">
+          <p>AKTYWNOŚĆ <span>UMIARKOWANA</span></p>
+          <p>Owale zorzowe otaczają oba bieguny magnetyczne. Przy silniejszej aktywności rozszerzają się ku niższym szerokościom geograficznym.</p>
+        </div>
+        <footer class="closing-line">Jedna gwiazda potrafi zapalić dwa końce świata.</footer>
+      </section>
+    </main>
+
+    <noscript>Ta opowieść potrzebuje JavaScriptu do sterowania filmami i interaktywnymi diagramami. Wszystkie kluczowe fakty pozostają opisane w treści strony.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
