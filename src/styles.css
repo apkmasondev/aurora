@@ -305,6 +305,31 @@ h1, h2 {
 .emission-points button[aria-checked='true']::before { background: var(--point-color); box-shadow: 0 0 0 5px rgba(5,13,20,.8), 0 0 22px var(--point-color); }
 .emission-points button:hover { color: var(--point-color); }
 
+@media (min-width: 721px) {
+  .emission-stage {
+    --emission-visual-offset: clamp(6.5rem, 18%, 9rem);
+    --emission-axis-x: calc(var(--emission-visual-offset) + 7.2%);
+  }
+  .emission-stage::after { left: var(--emission-axis-x); }
+  .emission-visual {
+    left: var(--emission-visual-offset);
+    width: calc(100% - var(--emission-visual-offset));
+  }
+  .altitude-scale { left: calc(var(--emission-axis-x) + 1.25rem); }
+  .emission-points button,
+  .emission-points button[aria-checked='true'] {
+    left: 0;
+    width: calc(var(--emission-axis-x) + .4rem);
+    translate: 0 -50%;
+    grid-template-columns: minmax(0, 1fr) .8rem;
+    column-gap: .75rem;
+    text-align: right;
+  }
+  .emission-points button::before { grid-column: 2; }
+  .emission-points button span,
+  .emission-points button small { grid-column: 1; }
+}
+
 .emission-fact { align-self: end; padding-bottom: clamp(1rem, 8vh, 5rem); }
 .fact-index { margin: 0 0 1rem; color: var(--active-color, var(--green)); font-family: 'Newsreader Variable', Georgia, serif; font-size: 2.25rem; }
 .fact-index span { display: block; margin-top: .35rem; color: rgba(236,255,249,.55); font-family: 'Manrope Variable', sans-serif; font-size: .58rem; letter-spacing: .15em; }
@@ -334,13 +359,20 @@ h1, h2 {
 .sun-halo { fill: none; stroke: #ffd36a; stroke-opacity: calc(.08 + var(--energy) * .24); stroke-width: calc(12px + var(--energy) * 16px); transition: stroke-opacity .35s ease, stroke-width .35s ease; }
 .solar-stream path { stroke-width: calc(2px + var(--energy) * 5px); opacity: calc(.3 + var(--energy) * .7); transition: stroke-width .35s ease, opacity .35s ease; }
 .solar-stream path:nth-child(even) { stroke-width: calc(1px + var(--energy) * 2px); }
-.field-lines path { stroke-width: 3; opacity: calc(.28 + var(--energy) * .65); transition: opacity .35s ease; }
-.field-lines--north path { stroke: #60f2b1; }
-.field-lines--south path { stroke: #ff5d82; }
-.magnetosphere { fill: none; stroke: rgba(159,216,210,.12); stroke-width: 28; filter: url(#systemGlow); }
+.field-lines path {
+  opacity: calc(.22 + var(--energy) * .66);
+  transition: opacity .35s ease, stroke-width .35s ease;
+  vector-effect: non-scaling-stroke;
+}
+.field-lines path:nth-child(1) { stroke-width: 2; }
+.field-lines path:nth-child(2) { stroke-width: 2.5; }
+.field-lines path:nth-child(3) { stroke-width: 3.25; }
+.field-lines--north path { stroke: url('#fieldNorth'); }
+.field-lines--south path { stroke: url('#fieldSouth'); }
+.magnetosphere { fill: url('#magnetosphereWash'); stroke: rgba(159,216,210,.13); stroke-width: 24; filter: url(#systemGlow); }
 .auroral-oval { fill: none; stroke-width: calc(5px + var(--energy) * 8px); transition: opacity .3s ease, stroke-width .35s ease; }
-.auroral-oval--north { stroke: var(--green); }
-.auroral-oval--south { stroke: var(--red); }
+.auroral-oval--north { stroke: url('#northOvalStroke'); }
+.auroral-oval--south { stroke: url('#southOvalStroke'); }
 .axis-line { fill: none; stroke: rgba(236,255,249,.32); stroke-width: 2; }
 .system-labels { fill: rgba(236,255,249,.45); font: 600 17px 'Manrope Variable', sans-serif; letter-spacing: 3px; }
 .system-stage[data-focus='north'] .field-lines--south, .system-stage[data-focus='north'] .auroral-oval--south,

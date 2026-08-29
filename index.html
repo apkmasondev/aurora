@@ -128,19 +128,24 @@
               <radialGradient id="sunFill" cx="80%" cy="50%" r="70%"><stop offset="0" stop-color="#fff4b8"/><stop offset=".45" stop-color="#ffd36a"/><stop offset="1" stop-color="#f28a35"/></radialGradient>
               <radialGradient id="earthFill" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#e9fff8"/><stop offset=".42" stop-color="#87bfc7"/><stop offset=".68" stop-color="#244d61"/><stop offset="1" stop-color="#06111a"/></radialGradient>
               <linearGradient id="solarFlow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd36a"/><stop offset=".74" stop-color="#ffd36a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd36a" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fieldNorth" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60f2b1" stop-opacity=".45"/><stop offset=".48" stop-color="#60f2b1"/><stop offset="1" stop-color="#60f2b1" stop-opacity=".3"/></linearGradient>
+              <linearGradient id="fieldSouth" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5d82" stop-opacity=".45"/><stop offset=".48" stop-color="#ff5d82"/><stop offset="1" stop-color="#ff5d82" stop-opacity=".3"/></linearGradient>
+              <linearGradient id="northOvalStroke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60f2b1" stop-opacity=".38"/><stop offset=".55" stop-color="#60f2b1"/><stop offset="1" stop-color="#b8ffe1"/></linearGradient>
+              <linearGradient id="southOvalStroke" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb1c4"/><stop offset=".45" stop-color="#ff5d82"/><stop offset="1" stop-color="#ff5d82" stop-opacity=".38"/></linearGradient>
+              <radialGradient id="magnetosphereWash" cx="39%" cy="50%" r="72%"><stop offset="0" stop-color="#9fd8d2" stop-opacity=".055"/><stop offset=".62" stop-color="#9fd8d2" stop-opacity=".022"/><stop offset="1" stop-color="#9fd8d2" stop-opacity="0"/></radialGradient>
               <filter id="systemGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
             </defs>
             <g class="sun-group"><circle cx="-84" cy="450" r="250" fill="url(#sunFill)"/><circle class="sun-halo" cx="-84" cy="450" r="276"/></g>
             <g class="solar-stream" fill="none" stroke="url(#solarFlow)" stroke-linecap="round">
               <path d="M162 310C390 268 564 296 754 338"/><path d="M154 377C388 350 574 361 790 397"/><path d="M150 450H802"/><path d="M154 523C388 550 574 539 790 503"/><path d="M162 590C390 632 564 604 754 562"/>
             </g>
+            <path class="magnetosphere" d="M748 450C762 246 850 160 1008 151c178-10 345 99 434 299-89 200-256 309-434 299-158-9-246-95-260-299Z"/>
             <g class="field-lines field-lines--north" fill="none" stroke-linecap="round">
-              <path d="M690 450C708 252 844 159 1044 174c173 13 268 116 310 276"/><path d="M724 450c19-153 127-226 294-211 144 13 225 93 273 211"/><path d="M762 450c24-104 111-152 238-135 102 14 166 65 213 135"/>
+              <path d="M746 450C760 254 845 151 1004 143c191-10 346 108 451 307"/><path d="M786 450c18-143 84-223 223-237 161-16 287 86 383 237"/><path d="M824 450c24-98 77-155 187-169 123-15 225 56 309 169"/>
             </g>
             <g class="field-lines field-lines--south" fill="none" stroke-linecap="round">
-              <path d="M690 450c18 198 154 291 354 276 173-13 268-116 310-276"/><path d="M724 450c19 153 127 226 294 211 144-13 225-93 273-211"/><path d="M762 450c24 104 111 152 238 135 102-14 166-65 213-135"/>
+              <path d="M746 450c14 196 99 299 258 307 191 10 346-108 451-307"/><path d="M786 450c18 143 84 223 223 237 161 16 287-86 383-237"/><path d="M824 450c24 98 77 155 187 169 123 15 225-56 309-169"/>
             </g>
-            <ellipse class="magnetosphere" cx="997" cy="450" rx="210" ry="284"/>
             <g class="earth-group">
               <circle cx="997" cy="450" r="126" fill="url(#earthFill)"/>
               <path d="M997 324c-36 29-54 73-54 126s18 97 54 126" fill="#0a202d" fill-opacity=".36"/>
